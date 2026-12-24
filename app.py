@@ -161,7 +161,7 @@ if uploaded_file is not None:
 
                # Apply tuned accident detection threshold
 
-                ACCIDENT_THRESHOLD = 0.40
+                ACCIDENT_THRESHOLD = 0.55
 
                 accident_score = 1 - non_accident_score
 
@@ -201,9 +201,9 @@ if uploaded_file is not None:
             )
 
             st.caption(
-                "Accident decision threshold: 40%. "
+                "Accident decision threshold: 55%. "
                 "Threshold selected using the validation dataset. "
-                "A lower threshold may increase false alarms."
+                " A higher threshold may reduce false alarms but may miss some accidents."
             )
     except Exception as error:
         st.error(
