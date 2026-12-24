@@ -8,6 +8,14 @@ This project uses Deep Learning and Transfer Learning to classify images into tw
 
 A Streamlit web application allows users to upload an image and view the model's prediction.
 
+## Live Demo
+
+Try the application here: [Accident Detection System](https://accident-detection-cnn-bsdglly3ufoabqf4qp2rbw.streamlit.app/)
+
+## Prediction Threshold
+
+The deployed application uses an accident prediction threshold of **55%**, selected based on validation results. A higher threshold may reduce false alarms but can miss some accidents.
+
 ## Model Development
 Three approaches were experimented with:
 
